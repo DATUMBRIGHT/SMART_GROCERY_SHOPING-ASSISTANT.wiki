@@ -2,7 +2,7 @@ Welcome to the AI_Shopping_Assistant wiki
 <head></head><h1 style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"Smart Grocery App Wiki</h1>
 
 <p align="center">
-  <img src="https://github.com/UNH-TCOE-ECECS/AI_Shopping_Assistant/blob/main/docs/app_pitch_poster.png?raw=True" alt="System Architecture" width="600">
+  <img src="https://github.com/DATUMBRIGHT/SMART_GROCERY_SHOPING-ASSISTANT/blob/main/docs/Screenshot%202025-05-05%20at%2012.05.43%E2%80%AFAM.png?raw=True" alt="System Architecture" width="600">
 </p>
 
 
